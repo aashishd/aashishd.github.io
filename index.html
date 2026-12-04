@@ -4,17 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashish Dhiman — Machine Learning Engineer</title>
-<meta name="description" content="Lead Machine Learning Engineer with 13+ years taking ML from research to production. Representation learning, embeddings, computer vision. Gent, Belgium.">
+<meta name="description" content="Ashish Dhiman, machine learning engineer. Thirteen years taking ML from research to production: representation learning, embeddings and computer vision, at global scale across TomTom and HERE. Gent, Belgium.">
 <meta property="og:title" content="Ashish Dhiman — Machine Learning Engineer">
-<meta property="og:description" content="13+ years taking ML from research to production. Representation learning, embeddings, computer vision.">
+<meta property="og:description" content="Machine learning engineer. Thirteen years from research to production, at global scale across TomTom and HERE.">
 <meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F3A5F'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ashish Dhiman",
   "jobTitle": "Machine Learning Engineer",
+  "description": "Machine learning engineer specialising in representation learning, embeddings and computer vision over geospatial data.",
   "address": { "@type": "PostalAddress", "addressLocality": "Gent", "addressCountry": "BE" },
   "alumniOf": "Georgia Institute of Technology",
   "sameAs": [
@@ -26,405 +30,630 @@
 </script>
 <style>
   :root {
-    --bg: #fdfdfc;
-    --card: #ffffff;
-    --fg: #21272f;
-    --muted: #5b6470;
-    --accent: #1F3A5F;
-    --accent-soft: #eef2f7;
-    --border: #e3e6ea;
-    --pill-bg: #f1f3f5;
+    --bg: #FBFBF9;
+    --bg-rgb: 251,251,249;
+    --surface: #FFFFFF;
+    --ink: #16202B;
+    --muted: #5C6773;
+    --line: #E4E7EC;
+    --brand: #1F3A5F;
+    --accent: #1F9E96;
+    --accent-soft: rgba(31,158,150,0.10);
+    --accent-hover: rgba(31,158,150,0.18);
+    --font-display: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #11151a;
-      --card: #171c23;
-      --fg: #dde3ea;
-      --muted: #8b95a3;
-      --accent: #8fb3e0;
-      --accent-soft: #1c2530;
-      --border: #2a323d;
-      --pill-bg: #1f2730;
+      --bg: #0C141D;
+      --bg-rgb: 12,20,29;
+      --surface: #121C27;
+      --ink: #DCE3EA;
+      --muted: #8794A2;
+      --line: #233040;
+      --brand: #7FA8D8;
+      --accent: #3FD0C7;
+      --accent-soft: rgba(63,208,199,0.12);
+      --accent-hover: rgba(63,208,199,0.20);
     }
   }
+
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
     margin: 0;
     background: var(--bg);
-    color: var(--fg);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
     line-height: 1.6;
-    font-size: 16px;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
-  main { max-width: 820px; margin: 0 auto; padding: 56px 24px 80px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
 
-  /* ---- header ---- */
-  .head-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px 24px; flex-wrap: wrap; }
-  header h1 {
-    margin: 0;
-    font-size: clamp(1.9rem, 5vw, 2.5rem);
-    letter-spacing: -0.02em;
-    line-height: 1.15;
-  }
-  .btn-primary {
-    display: inline-flex; align-items: center; gap: 6px;
-    padding: 6px 14px;
-    border: 1px solid var(--accent);
-    border-radius: 999px;
-    font-size: 0.85rem; font-weight: 500;
-    background: var(--accent-soft); color: var(--accent);
-    white-space: nowrap;
-    margin-top: 10px;
-    transition: filter .15s;
-  }
-  .btn-primary:hover { text-decoration: none; filter: brightness(.96); }
-  .btn-primary svg { width: 14px; height: 14px; fill: currentColor; }
-  .tagline { margin: 6px 0 0; font-size: 1.15rem; color: var(--accent); font-weight: 600; }
-  .location { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; display: flex; align-items: center; gap: 6px; }
-  .location svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
-  .summary { margin: 20px 0 0; max-width: 64ch; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .links a {
-    display: inline-flex; align-items: center; gap: 7px;
-    padding: 7px 14px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    font-size: 0.9rem;
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  .sect { padding: 46px 0; scroll-margin-top: 24px; }
+
+  /* ---- section label ---- */
+  .sect-title {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
     font-weight: 500;
-    color: var(--fg);
-    background: var(--card);
-    transition: border-color .15s, background .15s;
-  }
-  .links a:hover { text-decoration: none; border-color: var(--accent); background: var(--accent-soft); }
-  .links svg { width: 15px; height: 15px; fill: currentColor; opacity: .8; }
-
-  /* ---- highlights ---- */
-  .highlights {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 14px;
-    margin-top: 40px;
-  }
-  .highlights div {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 20px 22px;
-  }
-  .highlights strong { display: block; font-size: 1.35rem; color: var(--accent); letter-spacing: -0.01em; }
-  .highlights span { font-size: 0.88rem; color: var(--muted); line-height: 1.45; display: block; margin-top: 4px; }
-
-  /* ---- sections ---- */
-  section { margin-top: 56px; }
-  h2 {
-    font-size: 0.8rem;
     text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    margin: 0 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .sect-note { margin: -10px 0 22px; color: var(--muted); font-size: 0.96rem; }
+
+  /* ---- hero ---- */
+  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero canvas {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    z-index: 0; pointer-events: none;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg,
+      rgba(var(--bg-rgb),0.46) 0%,
+      rgba(var(--bg-rgb),0) 36%,
+      rgba(var(--bg-rgb),0) 68%,
+      rgba(var(--bg-rgb),0.96) 100%);
+  }
+  .hero .wrap {
+    position: relative; z-index: 2;
+    padding-top: clamp(84px, 12vh, 120px);
+    padding-bottom: 64px;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
     letter-spacing: 0.14em;
+    text-transform: uppercase;
     color: var(--accent);
     margin: 0 0 18px;
-    font-weight: 700;
   }
-
-  /* ---- experience (collapsibles) ---- */
-  details {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    margin-bottom: 12px;
-    overflow: hidden;
-  }
-  summary {
-    list-style: none;
-    cursor: pointer;
-    padding: 16px 44px 16px 18px;
-    position: relative;
-    transition: background .15s;
-  }
-  summary::-webkit-details-marker { display: none; }
-  summary:hover { background: var(--accent-soft); }
-  summary::after {
-    content: "";
-    position: absolute;
-    right: 18px; top: 24px;
-    width: 8px; height: 8px;
-    border-right: 2px solid var(--muted);
-    border-bottom: 2px solid var(--muted);
-    transform: rotate(45deg);
-    transition: transform .2s;
-  }
-  details[open] summary::after { transform: rotate(225deg); top: 28px; }
-  .role-line { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
-  .role { font-weight: 650; font-size: 1.02rem; }
-  .dates { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
-  .org { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
-  .hook { font-size: 0.92rem; margin-top: 8px; color: var(--fg); opacity: .85; }
-  details ul { margin: 0; padding: 4px 20px 18px 36px; border-top: 1px solid var(--border); }
-  details li { margin-top: 10px; font-size: 0.95rem; }
-  details li::marker { color: var(--accent); }
-
-  /* ---- projects ---- */
-  .project {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 18px;
-    margin-bottom: 12px;
-  }
-  .project .role-line { margin-bottom: 4px; }
-  .badge {
-    display: inline-block;
-    font-size: 0.72rem;
+  .thesis {
+    font-family: var(--font-display);
     font-weight: 600;
+    font-size: clamp(2.6rem, 7vw, 4.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin: 0;
+  }
+  .lede {
+    font-size: clamp(1.02rem, 2vw, 1.18rem);
+    line-height: 1.55;
+    color: var(--muted);
+    margin: 22px 0 0;
+    max-width: 54ch;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; align-items: center; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 7px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink);
+    background: var(--surface);
+    transition: border-color .15s, color .15s;
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .links a svg { width: 14px; height: 14px; fill: currentColor; opacity: .85; }
+  .links a.cv {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .links a.cv:hover { background: var(--accent-hover); }
+
+  /* ---- now cards ---- */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .cards.single { display: block; }
+  .cards.single .card { max-width: 480px; }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 18px 16px;
+    background: var(--surface);
+    display: flex; flex-direction: column;
+  }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+  .card h3 { font-family: var(--font-display); font-size: 1.12rem; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+  .pill {
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.07em;
     color: var(--accent);
     background: var(--accent-soft);
     border-radius: 999px;
-    padding: 3px 10px;
+    padding: 3px 9px;
     white-space: nowrap;
   }
-  .project p { margin: 8px 0 0; font-size: 0.95rem; }
-  .more-link { font-size: 0.9rem; }
+  .card p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+  .card-link { font-family: var(--font-mono); font-size: 0.76rem; margin-top: 12px; }
+
+  /* ---- case studies ---- */
+  .case {
+    display: grid;
+    grid-template-columns: 134px 1fr;
+    gap: 24px;
+    padding: 24px 0;
+    border-top: 1px solid var(--line);
+  }
+  .case:first-of-type { border-top: none; padding-top: 2px; }
+  .coord { font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); line-height: 1.5; }
+  .coord .lat { display: block; color: var(--accent); }
+  .coord .yr { display: block; margin-top: 3px; }
+  .case .org {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin: 0 0 5px;
+  }
+  .case-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.32rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin: 0 0 9px;
+  }
+  .case-hook { font-size: 1.02rem; margin: 0 0 15px; color: var(--ink); }
+  .par { margin: 0; }
+  .par > div {
+    display: grid;
+    grid-template-columns: 86px 1fr;
+    gap: 16px;
+    padding: 8px 0;
+    border-top: 1px dashed var(--line);
+  }
+  .par dt {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    padding-top: 3px;
+  }
+  .par dd { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+  .par dd strong { color: var(--accent); font-weight: 600; }
+  .also {
+    margin: 26px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-size: 0.92rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .also strong { color: var(--accent); font-weight: 600; }
+
+  /* ---- experience timeline (horizontal) ---- */
+  .htl { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 18px; margin-top: 26px; }
+  .htl-track { position: absolute; top: 5px; left: 4px; right: 4px; height: 2px; background: var(--line); }
+  .htl-item { position: relative; padding-top: 22px; }
+  .htl-dot {
+    position: absolute; top: 0; left: 0;
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--muted); border: 2px solid var(--bg);
+  }
+  .htl-item.present .htl-dot { background: var(--accent); }
+  .htl-item.present .htl-dot::after {
+    content: ""; position: absolute; inset: -5px;
+    border-radius: 50%; border: 2px solid var(--accent);
+    animation: ping 1.9s ease-out infinite;
+  }
+  @keyframes ping {
+    0% { transform: scale(.5); opacity: .85; }
+    100% { transform: scale(2); opacity: 0; }
+  }
+  .t-dates { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); letter-spacing: 0.02em; }
+  .htl-item.present .t-dates { color: var(--accent); }
+  .t-role { font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; margin: 5px 0 1px; line-height: 1.2; }
+  .t-org { color: var(--muted); font-size: 0.86rem; margin: 0; }
 
   /* ---- skills ---- */
-  .skill-group { margin-bottom: 16px; }
-  .skill-group h3 { font-size: 0.9rem; margin: 0 0 8px; color: var(--muted); font-weight: 600; }
+  .skills-grid { display: grid; gap: 18px; }
+  .sk-group h3 {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    margin: 0 0 9px;
+  }
   .pills { display: flex; flex-wrap: wrap; gap: 8px; }
   .pills span {
-    background: var(--pill-bg);
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 0.84rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 0.82rem;
   }
 
-  /* ---- pubs / education ---- */
-  .item { padding: 14px 0; border-bottom: 1px solid var(--border); }
-  .item:last-child { border-bottom: none; }
-  .item .role-line { align-items: baseline; }
-  .item p { margin: 4px 0 0; font-size: 0.92rem; color: var(--muted); }
-
-  footer {
-    margin-top: 72px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border);
+  /* ---- credentials ---- */
+  .cred-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+  .cred-h {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
     color: var(--muted);
-    font-size: 0.85rem;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
+    margin: 0 0 6px;
+  }
+  .cred-item { padding: 11px 0; border-top: 1px solid var(--line); font-size: 0.93rem; line-height: 1.5; }
+  .ci-title { display: block; }
+  .ci-sub { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 1px; }
+
+  /* ---- footer ---- */
+  .foot { border-top: 1px solid var(--line); }
+  .foot .wrap {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    padding-top: 26px; padding-bottom: 60px;
+    font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted);
+  }
+  .foot .wrap a { color: var(--muted); }
+  .foot .wrap a:hover { color: var(--accent); }
+
+  /* ---- responsive ---- */
+  @media (max-width: 620px) {
+    body { font-size: 16px; }
+    .case { grid-template-columns: 1fr; gap: 12px; }
+    .coord { display: flex; gap: 16px; }
+    .coord .lat, .coord .yr { display: inline; margin: 0; }
+    .par > div { grid-template-columns: 1fr; gap: 3px; }
+    .cred-grid { grid-template-columns: 1fr; gap: 24px; }
+    .htl { grid-template-columns: 1fr; row-gap: 20px; }
+    .htl-track { top: 4px; bottom: 4px; left: 4px; right: auto; width: 2px; height: auto; }
+    .htl-item { padding-top: 0; padding-left: 26px; }
+    .htl-dot { top: 4px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .htl-item.present .htl-dot::after { animation: none; opacity: 0; }
   }
 </style>
 </head>
 <body>
-<main>
 
-  <header>
-    <div class="head-row">
-      <h1>Ashish Dhiman</h1>
-      <a class="btn-primary" href="AshishDhiman-Resume-2026-06-12.pdf" download>
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
-        Download resume (PDF)</a>
+  <header class="hero">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="eyebrow">Machine Learning Engineer · Gent · 51.05°N 3.72°E</p>
+      <h1 class="thesis">Ashish Dhiman</h1>
+      <p class="lede">Thirteen years taking machine learning from research to production.
+        Representation learning, embeddings and computer vision, at global scale across TomTom and HERE.</p>
+      <nav class="links" aria-label="Profile and links">
+        <a href="https://github.com/aashishd">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub</a>
+        <a href="https://linkedin.com/in/ashishdhiman89">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 0H2.4A2.4 2.4 0 0 0 0 2.4v11.2A2.4 2.4 0 0 0 2.4 16h11.2a2.4 2.4 0 0 0 2.4-2.4V2.4A2.4 2.4 0 0 0 13.6 0zM4.98 13.5H2.6V6.1h2.38v7.4zM3.79 5.07a1.38 1.38 0 1 1 0-2.76 1.38 1.38 0 0 1 0 2.76zM13.5 13.5h-2.37V9.9c0-.86-.02-1.96-1.2-1.96-1.2 0-1.38.93-1.38 1.9v3.66H6.18V6.1h2.28v1.01h.03c.32-.6 1.09-1.23 2.25-1.23 2.4 0 2.85 1.58 2.85 3.64v3.98z"/></svg>
+          LinkedIn</a>
+        <a href="mailto:ashish.dhiman.nith@gmail.com">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555zM0 4.697v7.104l5.803-3.558L0 4.697zM6.761 8.83l-6.57 4.026A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757zm3.436-.586L16 11.801V4.697l-5.803 3.546z"/></svg>
+          Email</a>
+        <a href="https://medium.com/@ashish.dhiman">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.025 8c0 2.485-2.02 4.5-4.513 4.5A4.506 4.506 0 0 1 0 8c0-2.486 2.02-4.5 4.512-4.5A4.506 4.506 0 0 1 9.025 8zm4.95 0c0 2.34-1.01 4.236-2.256 4.236-1.246 0-2.256-1.897-2.256-4.236 0-2.34 1.01-4.236 2.256-4.236 1.246 0 2.256 1.897 2.256 4.236zM16 8c0 2.096-.355 3.795-.794 3.795-.438 0-.793-1.7-.793-3.795 0-2.096.355-3.795.794-3.795.438 0 .793 1.699.793 3.795z"/></svg>
+          Medium</a>
+        <a class="cv" href="AshishDhiman-Resume-2026-06-12.pdf" download>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
+          Résumé (PDF)</a>
+      </nav>
     </div>
-    <p class="tagline">Machine Learning Engineer</p>
-    <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Gent, Belgium</p>
-    <p class="summary">Lead Machine Learning Engineer with 13+ years taking ML from research to
-    production. Specialized in representation learning, embeddings, and computer vision, with RAG
-    and NLP. Proven at global scale across TomTom and HERE; inventor on a granted US patent and
-    co-author of EU-funded research.</p>
-    <nav class="links">
-      <a href="https://github.com/aashishd">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        GitHub</a>
-      <a href="https://linkedin.com/in/ashishdhiman89">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 0H2.4A2.4 2.4 0 0 0 0 2.4v11.2A2.4 2.4 0 0 0 2.4 16h11.2a2.4 2.4 0 0 0 2.4-2.4V2.4A2.4 2.4 0 0 0 13.6 0zM4.98 13.5H2.6V6.1h2.38v7.4zM3.79 5.07a1.38 1.38 0 1 1 0-2.76 1.38 1.38 0 0 1 0 2.76zM13.5 13.5h-2.37V9.9c0-.86-.02-1.96-1.2-1.96-1.2 0-1.38.93-1.38 1.9v3.66H6.18V6.1h2.28v1.01h.03c.32-.6 1.09-1.23 2.25-1.23 2.4 0 2.85 1.58 2.85 3.64v3.98z"/></svg>
-        LinkedIn</a>
-      <a href="mailto:ashish.dhiman.nith@gmail.com">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555zM0 4.697v7.104l5.803-3.558L0 4.697zM6.761 8.83l-6.57 4.026A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757zm3.436-.586L16 11.801V4.697l-5.803 3.546z"/></svg>
-        Email</a>
-      <a href="https://medium.com/@ashish.dhiman">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.025 8c0 2.485-2.02 4.5-4.513 4.5A4.506 4.506 0 0 1 0 8c0-2.486 2.02-4.5 4.512-4.5A4.506 4.506 0 0 1 9.025 8zm4.95 0c0 2.34-1.01 4.236-2.256 4.236-1.246 0-2.256-1.897-2.256-4.236 0-2.34 1.01-4.236 2.256-4.236 1.246 0 2.256 1.897 2.256 4.236zM16 8c0 2.096-.355 3.795-.794 3.795-.438 0-.793-1.7-.793-3.795 0-2.096.355-3.795.794-3.795.438 0 .793 1.699.793 3.795z"/></svg>
-        Medium</a>
-    </nav>
   </header>
 
-  <div class="highlights">
-    <div><strong>13+ years</strong><span>machine learning, from research to production</span></div>
-    <div><strong>US patent, granted</strong><span>lane estimation from satellite imagery</span></div>
-    <div><strong>2 research papers</strong><span>EU-funded Earth-observation project</span></div>
-  </div>
+  <main>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skill-group">
-      <h3>ML &amp; Deep Learning</h3>
-      <div class="pills">
-        <span>Representation Learning</span><span>Embeddings</span><span>Computer Vision</span>
-        <span>NLP</span><span>LLMs</span><span>RAG</span><span>Graph Neural Networks</span>
-        <span>Contrastive Learning</span><span>Object Detection</span><span>Segmentation</span><span>MLOps</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <h3>Frameworks</h3>
-      <div class="pills">
-        <span>PyTorch</span><span>PyTorch Lightning</span><span>TensorFlow</span><span>Keras</span>
-        <span>scikit-learn</span><span>pandas</span><span>OpenCV</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <h3>Platforms &amp; Data</h3>
-      <div class="pills">
-        <span>AWS</span><span>Azure</span><span>Spark</span><span>Databricks</span>
-        <span>Kubernetes</span><span>Vector Databases</span><span>Jenkins</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <h3>Languages</h3>
-      <div class="pills">
-        <span>Python</span><span>Scala</span><span>Java</span><span>C#</span><span>JavaScript</span><span>Julia</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="item">
-      <div class="role-line">
-        <span class="role">MS, Computer Science — Machine Learning Specialisation</span>
-        <span class="dates">2020 – 2023</span>
-      </div>
-      <p>Georgia Institute of Technology, Atlanta</p>
-    </div>
-    <div class="item">
-      <div class="role-line">
-        <span class="role">B.E., Electrical &amp; Electronics</span>
-        <span class="dates">2008 – 2012</span>
-      </div>
-      <p>NIT Hamirpur</p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-
-    <details open>
-      <summary>
-        <div class="role-line">
-          <span class="role">Lead Machine Learning Engineer — Applied Sciences</span>
-          <span class="dates">Feb 2020 – Present</span>
+    <section class="sect" id="now">
+      <div class="wrap">
+        <h2 class="sect-title">Now</h2>
+        <p class="sect-note">A side project I built and shipped solo.</p>
+        <div class="cards single">
+          <article class="card">
+            <div class="card-head"><h3>UpLift</h3><span class="pill">On the App Store</span></div>
+            <p>A free, minimalist strength-training app for iPhone (Flutter, Firebase, SQLite). It works offline
+              first, charts progress, and shows the active workout on the lock screen. Built solo via spec-driven,
+              agentic development: I author the PRDs and specs, then orchestrate AI coding agents to implement and
+              review. Live on the App Store since September 2026.</p>
+            <a class="card-link" href="https://apps.apple.com/app/id6787449334">UpLift on the App Store →</a>
+            <a class="card-link" href="https://thunderstackai.com/uplift">thunderstackai.com/uplift →</a>
+          </article>
         </div>
-        <div class="org">TomTom · Gent, Belgium</div>
-        <div class="hook">Sole applied scientist on a leadership-sponsored moonshot: a unified embedding layer over TomTom's global map data.</div>
-      </summary>
-      <ul>
-        <li>Architect of a unified <strong>embedding layer</strong> giving consistent vector representations across heterogeneous map data (roads, lanes, networks, POIs, signs) so internal and external teams build APIs, tools, and agents on one foundation. Own model selection, incremental delta-embedding generation, and hybrid deterministic + semantic retrieval; applying <strong>Matryoshka Representation Learning</strong> for adaptive multi-resolution embeddings. Built via spec-driven, agentic development — authoring specs and orchestrating AI coding agents.</li>
-        <li>As internal ML consultant to the Guidance &amp; Navigation org, built an end-to-end traffic-sign↔road map-matcher that raised matching accuracy from <strong>67% to 99%</strong>, plus a lane-restriction detection system and road-median→lane-border matching across navigation products.</li>
-        <li>Led the HD Lane feature team — computer-vision models and map-matching over HD aerial and LiDAR data for autonomous-driving maps.</li>
-        <li>Spearheaded an EU-co-funded research project (<a href="https://globalearthmonitor.eu">Global Earth Monitor</a>) on automated global land-cover mapping; deep-learning classification and change detection cut global automation cost <strong>40%</strong> and produced two published papers.</li>
-        <li>Built map-data representation models beyond the core platform: a <strong>Graph Neural Network</strong> road-network comparison system, and a contrastive-learning + vector-database system detecting suspicious OpenStreetMap changesets (anti-vandalism).</li>
-        <li>Created a context-driven feature-prioritization system for TomTom Core map that cut data size while preserving quality, contributing to <strong>five major client contracts</strong>; won the TomTom Global Hackathon (2022).</li>
-      </ul>
-    </details>
+      </div>
+    </section>
 
-    <details>
-      <summary>
-        <div class="role-line">
-          <span class="role">Senior Data Scientist — HD Mapping</span>
-          <span class="dates">May 2016 – Jan 2020</span>
+    <section class="sect" id="work">
+      <div class="wrap">
+        <h2 class="sect-title">Selected work</h2>
+
+        <div class="case">
+          <div class="coord"><span class="lat">51.05°N 3.72°E</span><span class="yr">2020 — now</span></div>
+          <div class="case-body">
+            <p class="org">TomTom · Gent</p>
+            <h3 class="case-title">A unified embedding layer over a global map</h3>
+            <p class="case-hook">Sole applied scientist on a leadership-sponsored moonshot.</p>
+            <dl class="par">
+              <div><dt>Problem</dt><dd>Roads, lanes, networks, POIs and signs each carried their own bespoke
+                representation. Nothing let internal or external teams build on a shared foundation.</dd></div>
+              <div><dt>Approach</dt><dd>A unified embedding layer with incremental delta-embeddings and hybrid
+                deterministic + semantic retrieval, applying <strong>Matryoshka Representation Learning</strong>
+                for adaptive multi-resolution embeddings. Built spec-first, orchestrating AI coding agents.</dd></div>
+              <div><dt>Result</dt><dd>One foundation that internal and external teams build APIs, tools and
+                agents on.</dd></div>
+            </dl>
+          </div>
         </div>
-        <div class="org">HERE Maps · Mumbai, India</div>
-        <div class="hook">Computer vision over HD aerial and satellite imagery for ADAS mapping products.</div>
-      </summary>
-      <ul>
-        <li>Built and trained a <strong>U-Net</strong> model detecting road boundaries and lane markings from HD aerial imagery — core components of the company's ADAS mapping product.</li>
-        <li>Developed a satellite-imagery road-detection system (<strong>EfficientNet</strong>) generating road boundaries and centerlines for HD Maps.</li>
-        <li>Created a detection pipeline for painted road signs across North America (<strong>YOLOv3</strong>), enhancing navigation features with aerial-imagery data.</li>
-        <li>Designed an automated geometry-snapping system matching places to the correct roads, cutting processing time from <strong>one week to one day</strong>.</li>
-        <li>Built an automated lane-traversal detection system for intersections, cutting manual processing time by <strong>95%</strong>.</li>
-        <li>Won company hackathons three years running (<strong>2017–2019</strong>).</li>
-      </ul>
-    </details>
 
-    <details>
-      <summary>
-        <div class="role-line">
-          <span class="role">Founding Member, Tech Team</span>
-          <span class="dates">Oct 2017 – Aug 2018</span>
+        <div class="case">
+          <div class="coord"><span class="lat">19.08°N 72.88°E</span><span class="yr">2016 — 2020</span></div>
+          <div class="case-body">
+            <p class="org">HERE Maps · Mumbai</p>
+            <h3 class="case-title">HD map perception from imagery</h3>
+            <p class="case-hook">Computer vision turning raw imagery into ADAS-grade maps.</p>
+            <dl class="par">
+              <div><dt>Problem</dt><dd>ADAS maps needed road geometry, boundaries and signs extracted from
+                aerial and satellite imagery, at a scale impossible by hand.</dd></div>
+              <div><dt>Approach</dt><dd>A <strong>U-Net</strong> for boundaries and lane markings, an
+                <strong>EfficientNet</strong> road-detection model, and a <strong>YOLOv3</strong> pipeline for
+                painted road signs across North America.</dd></div>
+              <div><dt>Result</dt><dd>Place-to-road snapping cut from <strong>a week to a day</strong>;
+                intersection processing down <strong>95%</strong>. Core of the company's ADAS mapping product.</dd></div>
+            </dl>
+          </div>
         </div>
-        <div class="org">Unfound · Mumbai, India</div>
-        <div class="hook">Founding engineer of an NLP news-summarization startup.</div>
-      </summary>
-      <ul>
-        <li>Founding engineer — built and led the startup's 5-person tech team.</li>
-        <li>Architected a news-summarization platform powered by <strong>NLP</strong>, end to end.</li>
-        <li>Launched successfully to <strong>500+ active users</strong> in the first quarter.</li>
-      </ul>
-    </details>
 
-    <details>
-      <summary>
-        <div class="role-line">
-          <span class="role">Senior Software Engineer</span>
-          <span class="dates">Jun 2012 – Apr 2016</span>
+        <div class="case">
+          <div class="coord"><span class="lat">Global</span><span class="yr">2021 — 2023</span></div>
+          <div class="case-body">
+            <p class="org">TomTom · Global Earth Monitor (EU)</p>
+            <h3 class="case-title">Land cover at planet scale</h3>
+            <p class="case-hook">An EU-co-funded research project on automated global land-cover mapping.</p>
+            <dl class="par">
+              <div><dt>Problem</dt><dd>Mapping land cover and its change across the whole planet was manual,
+                slow and costly.</dd></div>
+              <div><dt>Approach</dt><dd>Deep-learning classification and change detection over multi-temporal
+                Earth-observation data.</dd></div>
+              <div><dt>Result</dt><dd>Global automation cost down <strong>40%</strong>, and
+                <strong>two published papers</strong>.</dd></div>
+            </dl>
+          </div>
         </div>
-        <div class="org">Atos Worldline · Pune, India</div>
-        <div class="hook">Real-time banking web services and customer-facing applications.</div>
-      </summary>
-      <ul>
-        <li>Developed real-time web services for banking systems.</li>
-        <li>Led the creation of a customer-facing banking application (<strong>AngularJS / Java</strong>).</li>
-        <li>Deployed the solution across multiple banking clients.</li>
-      </ul>
-    </details>
-  </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project">
-      <div class="role-line">
-        <span class="role">Iron Log</span>
-        <span class="badge">App Store — launch prep</span>
+        <p class="also">Also at TomTom: a sign-to-road matcher that lifted matching accuracy from
+          <strong>67% to 99%</strong>, a Graph Neural Network for road-network comparison, a contrastive-learning
+          system that flags suspicious OpenStreetMap edits, and a feature-prioritisation system that fed
+          <strong>five major client contracts</strong>. Winner, 2022 TomTom Global Hackathon.</p>
       </div>
-      <p>iOS strength-training app (Flutter, Firebase, SQLite), built solo via spec-driven, agentic
-      development — authoring PRDs and specs, orchestrating AI coding agents to implement and
-      review.</p>
-    </div>
-    <p class="more-link">More on <a href="https://github.com/aashishd">github.com/aashishd</a> →</p>
-  </section>
+    </section>
 
-  <section id="publications">
-    <h2>Publications &amp; Patent</h2>
-    <div class="item">
-      <div class="role-line">
-        <span class="role"><a href="https://patents.google.com/patent/US11391576B2/en">US Patent 11,391,576 B2</a></span>
-        <span class="dates">Granted</span>
+    <section class="sect" id="experience">
+      <div class="wrap">
+        <h2 class="sect-title">Experience</h2>
+        <div class="htl">
+          <div class="htl-track" aria-hidden="true"></div>
+          <div class="htl-item">
+            <span class="htl-dot" aria-hidden="true"></span>
+            <span class="t-dates">2012 — 2016</span>
+            <p class="t-role">Senior Software Engineer</p>
+            <p class="t-org">Atos Worldline · Pune</p>
+          </div>
+          <div class="htl-item">
+            <span class="htl-dot" aria-hidden="true"></span>
+            <span class="t-dates">2016 — 2020</span>
+            <p class="t-role">Senior Data Scientist</p>
+            <p class="t-org">HERE Maps · Mumbai</p>
+          </div>
+          <div class="htl-item">
+            <span class="htl-dot" aria-hidden="true"></span>
+            <span class="t-dates">2017 — 2018</span>
+            <p class="t-role">Founding Member, Tech</p>
+            <p class="t-org">Unfound · Mumbai</p>
+          </div>
+          <div class="htl-item present">
+            <span class="htl-dot" aria-hidden="true"></span>
+            <span class="t-dates">2020 — now</span>
+            <p class="t-role">Lead ML Engineer</p>
+            <p class="t-org">TomTom · Gent</p>
+          </div>
+        </div>
       </div>
-      <p>Inventor — lane geometry and direction estimation using temporal satellite imagery for known road geometries.</p>
-    </div>
-    <div class="item">
-      <div class="role-line">
-        <span class="role"><a href="https://cordis.europa.eu/project/id/101004112">Global Earth Monitor — EU research papers</a></span>
-        <span class="dates">2021 – 2023</span>
-      </div>
-      <p>Contributor — Map-Making Use Case; Land-Cover Continuous Monitoring (EU Horizon project, CORDIS results).</p>
-    </div>
-    <div class="item">
-      <div class="role-line">
-        <span class="role"><a href="https://medium.com/@ashish.dhiman">Writing on Medium</a></span>
-      </div>
-      <p>Occasional posts on ML engineering.</p>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <span>© 2026 Ashish Dhiman</span>
-    <span><a href="https://github.com/aashishd/aashishd.github.io">Page source on GitHub</a></span>
+    <section class="sect" id="skills">
+      <div class="wrap">
+        <h2 class="sect-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="sk-group">
+            <h3>ML &amp; Deep Learning</h3>
+            <div class="pills">
+              <span>Representation Learning</span><span>Embeddings</span><span>Computer Vision</span>
+              <span>NLP</span><span>LLMs</span><span>RAG</span><span>Graph Neural Networks</span>
+              <span>Contrastive Learning</span><span>Object Detection</span><span>Segmentation</span><span>MLOps</span>
+            </div>
+          </div>
+          <div class="sk-group">
+            <h3>Frameworks</h3>
+            <div class="pills">
+              <span>PyTorch</span><span>PyTorch Lightning</span><span>TensorFlow</span><span>Keras</span>
+              <span>scikit-learn</span><span>pandas</span><span>OpenCV</span>
+            </div>
+          </div>
+          <div class="sk-group">
+            <h3>Platforms &amp; Data</h3>
+            <div class="pills">
+              <span>AWS</span><span>Azure</span><span>Spark</span><span>Databricks</span>
+              <span>Kubernetes</span><span>Vector Databases</span><span>Jenkins</span>
+            </div>
+          </div>
+          <div class="sk-group">
+            <h3>Languages</h3>
+            <div class="pills">
+              <span>Python</span><span>Scala</span><span>Java</span><span>C#</span><span>JavaScript</span><span>Julia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sect" id="credentials">
+      <div class="wrap">
+        <h2 class="sect-title">Credentials</h2>
+        <div class="cred-grid">
+          <div class="cred-col">
+            <h3 class="cred-h">Education</h3>
+            <div class="cred-item">
+              <span class="ci-title">MS, Computer Science — ML specialisation</span>
+              <span class="ci-sub">Georgia Institute of Technology · 2020 – 2023</span>
+            </div>
+            <div class="cred-item">
+              <span class="ci-title">B.E., Electrical &amp; Electronics</span>
+              <span class="ci-sub">NIT Hamirpur · 2008 – 2012</span>
+            </div>
+          </div>
+          <div class="cred-col">
+            <h3 class="cred-h">Patent &amp; writing</h3>
+            <div class="cred-item">
+              <a href="https://patents.google.com/patent/US11391576B2/en">US Patent 11,391,576 B2</a>
+              <span class="ci-sub">Inventor — lane geometry &amp; direction from temporal satellite imagery (granted).</span>
+            </div>
+            <div class="cred-item">
+              <a href="https://cordis.europa.eu/project/id/101004112">Global Earth Monitor</a>
+              <span class="ci-sub">Two EU-funded papers on continuous land-cover monitoring.</span>
+            </div>
+            <div class="cred-item">
+              <a href="https://medium.com/@ashish.dhiman">Writing on Medium</a>
+              <span class="ci-sub">Occasional posts on ML engineering.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Ashish Dhiman</span>
+      <span>51.05°N 3.72°E · Gent</span>
+      <span><a href="https://github.com/aashishd/aashishd.github.io">Page source</a></span>
+    </div>
   </footer>
 
-</main>
+<script>
+(function () {
+  var canvas = document.getElementById('field');
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext('2d');
+  var hero = canvas.parentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var pts = [], raf = null, visible = true, W = 0, H = 0, DPR = 1;
+  var ink = '#16202B', acc = '#1F9E96';
+
+  function readColors() {
+    var s = getComputedStyle(document.documentElement);
+    ink = (s.getPropertyValue('--ink') || ink).trim();
+    acc = (s.getPropertyValue('--accent') || acc).trim();
+  }
+  function toRgb(h) {
+    h = h.replace('#', '');
+    if (h.length === 3) h = h[0]+h[0]+h[1]+h[1]+h[2]+h[2];
+    var n = parseInt(h, 16);
+    return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  }
+  function rgba(hex, a) { var c = toRgb(hex); return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + a + ')'; }
+
+  function size() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = hero.clientWidth; H = hero.clientHeight;
+    canvas.width = W * DPR; canvas.height = H * DPR;
+    canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  function make() {
+    var n = Math.min(Math.max((W * H) / 14000, 28), 104);
+    if (W < 560) n = Math.min(n, 40);
+    pts = [];
+    for (var i = 0; i < n; i++) {
+      pts.push({
+        x: Math.random() * W, y: Math.random() * H,
+        vx: (Math.random() - 0.5) * 0.18, vy: (Math.random() - 0.5) * 0.18,
+        r: Math.random() < 0.12 ? 2.6 : 1.3,
+        hot: Math.random() < 0.12
+      });
+    }
+  }
+  function step() {
+    ctx.clearRect(0, 0, W, H);
+    var D = 122, i, j;
+    for (i = 0; i < pts.length; i++) {
+      var p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+    }
+    ctx.lineWidth = 1;
+    for (i = 0; i < pts.length; i++) {
+      for (j = i + 1; j < pts.length; j++) {
+        var a = pts[i], b = pts[j];
+        var dx = a.x - b.x, dy = a.y - b.y, d = Math.sqrt(dx * dx + dy * dy);
+        if (d < D) {
+          ctx.strokeStyle = rgba(ink, (1 - d / D) * 0.18);
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+    }
+    for (i = 0; i < pts.length; i++) {
+      var q = pts[i];
+      ctx.beginPath();
+      ctx.fillStyle = q.hot ? rgba(acc, 0.9) : rgba(ink, 0.42);
+      ctx.arc(q.x, q.y, q.r, 0, 6.2832); ctx.fill();
+    }
+  }
+  function loop() { step(); raf = requestAnimationFrame(loop); }
+  function start() { if (raf == null && visible && !reduce.matches) loop(); }
+  function stop() { if (raf != null) { cancelAnimationFrame(raf); raf = null; } }
+
+  function init() {
+    readColors(); size(); make();
+    if (reduce.matches) step(); else start();
+  }
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      if (visible) start(); else stop();
+    }, { threshold: 0 }).observe(hero);
+  }
+  var rt = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(rt); rt = setTimeout(function () { stop(); init(); }, 200);
+  });
+  if (reduce.addEventListener) reduce.addEventListener('change', function () { stop(); init(); });
+  var dm = window.matchMedia('(prefers-color-scheme: dark)');
+  if (dm.addEventListener) dm.addEventListener('change', function () { readColors(); if (reduce.matches) step(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { stop(); init(); });
+
+  init();
+})();
+</script>
 </body>
 </html>
